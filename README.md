@@ -1,1 +1,2 @@
 Rachel Luginbill
+luginbir@oregonstate.edu
